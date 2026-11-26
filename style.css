@@ -98,7 +98,28 @@ body {
     padding-top: 1rem;
 }
 
-main{
+.alloy-hero{
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.alloy-hero-text{
+  text-align: center;
+  line-height: 2;
+  /* justify-self: end; */
+}
+
+.alloy-hero-text h1{
+  font-size: 2.5rem;
+}
+
+h2{
+  font-size: 2rem;
+}
+
+.alloy-hero-img{
   width: fit-content;
   margin-inline: auto;
   display: grid;
@@ -120,5 +141,77 @@ main{
   margin-right: 20%;
   font-size: 2rem;
   color: yellow;
+}
+
+.alloy-features{
+  margin-top: 5rem;
+}
+
+.alloy-features h2{
+ text-align: center;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  grid-template-columns:[text-start] 0.5fr [text-end img-start] 1fr [img-end];
+  grid-template-rows: [img-start] 1fr [img-end];
+  gap: 2rem;
+  max-width: 60%;
+  margin-inline: auto;
+  margin-top: 2rem;
+}
+
+.features-div {
+  border: none;
+  justify-self: center;
+ 
+}
+
+
+
+.features-div h3 {
+  font-size: 1.5rem;
+  
+}
+
+.features-wrapper {
+  padding-block: 2rem;
+  font-size: 1.2rem;
+ grid-area: text-start/text-end;
+
+}
+
+.features-wrapper > div {
+  padding-block: 0.3rem;
+  cursor: pointer;
+}
+
+.featured-img {
+  align-self: self-start;
+  display: grid;
+
+  overflow: hidden;
+}
+
+
+.featured-img img {
+  grid-area: img-start/img-start/img-end/img-end;
+  object-fit: contain;
+  transform: scale(0);
+  /* align-self: center; */
+}
+
+.featured-img .main-img {
+  grid-area: img-start/img-start/img-end/img-end;
+  min-height: 90vh;
+}
+
+.featured-item.current {
+  color: rgba(9, 202, 2, 0.849);
+}
+
+.featured-img img.featured {
+  transform: scale(1);
 }
 
